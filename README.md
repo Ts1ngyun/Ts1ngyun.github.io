@@ -1,23 +1,29 @@
-# Haoyu Hong · Portfolio
+# Haoyu Hong · Personal Website
 
-An English-first, bilingual personal archive for a Computer Science undergraduate at the University of Birmingham. The site contains two software projects, two public independent studies, a rotating language exhibit and an interactive personal workspace. [Live website](https://ts1ngyun.github.io/)
+A bilingual portfolio for a Computer Science undergraduate at the University of Birmingham. The original Welcome screen opens onto a dark blue desktop with a city wallpaper, window controls and a Dock. [Live website](https://ts1ngyun.github.io/)
 
-## Run locally
+## Explore
 
-From this directory run `python3 -m http.server 8000 --bind 127.0.0.1`, then open [the local preview](http://127.0.0.1:8000/). The production site is static HTML, CSS and JavaScript and has no compilation step or package dependencies.
+- Open the workspace to read the profile, find project repositories or contact Haoyu. Use the arrow keys inside its three tabs, Home and End to jump to either edge, and Escape to leave the expanded desktop. The language switch remembers English or Chinese.
+- Rotate the four-sided language building to see Java, Python, C++ and JavaScript.
+- The two project cards include the website source and a Windows cursor editor with three preview colors. Expand either screenshot to see the original workspace capture or the locally built Cursor Atelier v0.2.0 editor. The editor uses the geometric pointer from this portfolio. The version link opens the photographed release. [Cursor Atelier release](https://github.com/Ts1ngyun/cursor-atelier/releases/tag/app-v0.2.0)
+- The research section includes CI Retry Evidence and a formal verification study of an extremal stack-sorting problem. Each record gives its review status, findings and reproduction materials. [CI Retry Evidence](https://github.com/Ts1ngyun/CI-Retry-Evidence) · [Extremal stack sorting](https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality)
 
-## Maintain
+## Edit and preview
 
-- Edit English and Chinese in `index.html`. For translated elements update the visible English text, `data-en` and `data-zh`. The `haoyu-language` preference is shared with the earlier site.
-- Keep route anchors stable, including `#main`, `#work`, `#cursor-atelier`, `#research`, `#about` and `#workspace`. Workspace links may select a tab using `data-open-workspace`.
-- Project files carry platform, actual release or deployment status, stack and working resource links. The Cursor Atelier screenshot was captured from the locally built public app-v0.2.0 release, with the original geometric pointer from this portfolio loaded into its editor. The original desktop screenshot links to its full-size image. The live workspace control is a separate link.
-- Review the cited public research repository and its citation metadata before updating a study, results or publication status. Each record exposes a brief abstract, findings, attribution through source links, and reproduction resources. Project selection is curated.
-- Adjust color, spacing and motion tokens at the beginning of `styles.css`. The original processor drawing is in `assets/processor-study.svg`. Change interactive behavior in `script.js`. Keep the email address in the HTML and clipboard handler synchronized.
-- The city photograph and avatar come from this repository's original assets. Reference-site research captures stay in `docs/design-research/`.
-- GitHub Pages publishes from the root of `main` at `ts1ngyun.github.io`. The branch preview is independent of production. Merge only after the owner's final approval. Restore an earlier revision through a reviewed revert if needed.
+From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1` and open [the local preview](http://127.0.0.1:8000/). GitHub Pages serves static HTML, CSS and vanilla JavaScript from the root of `main`.
+
+- Keep English copy, `data-en` and `data-zh` in sync in `index.html`. Screenshot alternatives use `data-alt-en` and `data-alt-zh`. Keep the profile in the author's own words.
+- Preserve `#main`, `#workspace`, `#about`, `#work`, `#cursor-atelier`, `#research` and `#contact`. A direct visit to `#contact` opens the workspace contact tab.
+- The original layout, illustrations and interaction styles live in `styles.css`. Workspace, language, clipboard and exhibit controls live in `script.js`. Update their version strings in `index.html` when either file changes.
+- The avatar, city wallpaper, favicon and two project captures are local to `assets/`. Research links and publication status come from each study's public repository.
 
 ## Verify
 
-Run `node --check script.js`. For browser regression checks, start the local server above. With Playwright and its Chromium browser installed in your testing environment, run `node tests/portfolio.cjs`. Set `PLAYWRIGHT_MODULE` to an absolute module path if Playwright is external to this checkout. `PORTFOLIO_URL` sets the test origin. Set `QA_REPORT` to save the JSON result.
+Run `node --check script.js`. With the local server running and Playwright Chromium available, run `node tests/portfolio.cjs`. An external Playwright installation can be supplied with `PLAYWRIGHT_MODULE`. Use `PORTFOLIO_URL` for a different preview origin and `QA_REPORT` for JSON output.
 
-[Design system](docs/design-research/design-system.md) · [Reference study](docs/design-research/endfield/README.md) · [Visual and functional QA](docs/qa/README.md)
+[Design notes](docs/design-research/design-system.md) · [Reference study](docs/design-research/endfield/README.md) · [Visual and functional checks](docs/qa/README.md)
+
+## Contact
+
+[Email](mailto:hehehong2006@gmail.com) · [GitHub](https://github.com/Ts1ngyun) · [LinkedIn](https://www.linkedin.com/in/haoyuhong2006/)

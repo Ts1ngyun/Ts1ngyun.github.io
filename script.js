@@ -35,6 +35,8 @@
       "Please select and copy the email address.",
       "请选中邮箱地址进行复制。",
     ],
+    language: ["Language", "语言"],
+    github: ["Visit GitHub profile", "访问 GitHub 个人主页"],
     home: ["Haoyu Hong home", "Haoyu Hong 首页"],
     top: ["Back to top", "返回顶部"],
     navigation: ["Main navigation", "主导航"],
@@ -69,6 +71,7 @@
   function updateClock() {
     const now = new Date();
     const clock = $("#workspace-clock");
+    clock.dateTime = now.toISOString();
     clock.textContent = new Intl.DateTimeFormat(
       language === "zh" ? "zh-CN" : "en-GB",
       {
@@ -87,6 +90,9 @@
     $$("[data-en][data-zh]").forEach((element) => {
       element.textContent = element.dataset[language];
     });
+    $$("[data-alt-en][data-alt-zh]").forEach((image) => {
+      image.alt = language === "zh" ? image.dataset.altZh : image.dataset.altEn;
+    });
     $$("[data-lang]").forEach((button) =>
       button.setAttribute(
         "aria-pressed",
@@ -102,6 +108,8 @@
     const targets = {
       ".site-header .brand": "home",
       ".main-nav": "navigation",
+      ".language-switch": "language",
+      ".dock-github": "github",
       ".back-top": "top",
       ".workspace": "workspace",
       ".workspace-tabs": "tabs",
@@ -182,9 +190,12 @@
     expanded = next;
     workspace.classList.toggle("is-expanded", expanded);
     document.body.classList.toggle("expanded-workspace", expanded);
-    // Keep keyboard focus inside the expanded desktop without obscuring other content from assistive tech.
+    workspace.setAttribute("role", expanded ? "dialog" : "region");
+    if (expanded) workspace.setAttribute("aria-modal", "true");
+    else workspace.removeAttribute("aria-modal");
+    // Sibling sections stay outside the expanded dialog's focus order.
     $$(
-      ".site-header, .hero, .folio-strip, .work-section, .research, .profile-section, .directory-intro, .site-footer",
+      ".skip-link, .site-header, .hero-copy, .about-section, .work-section, .research-section, .site-footer",
     ).forEach((element) => {
       element.inert = expanded;
     });
@@ -346,49 +357,26 @@
     /* Use English when storage is unavailable. */
   }
   setLanguage(savedLanguage || "en", false);
-  selectTab("about");
+  selectTab(location.hash === "#contact" ? "contact" : "about");
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#contact") selectTab("contact", true);
+    if (location.hash === "#workspace") selectTab("about", true);
+  });
   $("#copyright-year").textContent = new Date().getFullYear();
   setInterval(updateClock, 60000);
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) updateClock();
   });
 
-  const plate = $(".plate");
-  const finePointer = matchMedia(
-    "(hover: hover) and (pointer: fine) and (min-width: 961px)",
-  );
-  function resetPlate() {
-    plate.style.removeProperty("--px");
-    plate.style.removeProperty("--py");
-  }
-  plate.addEventListener("pointermove", (event) => {
-    if (
-      !finePointer.matches ||
-      reducedMotion.matches ||
-      navigator.hardwareConcurrency <= 2
-    )
-      return;
-    const bounds = plate.getBoundingClientRect();
-    plate.style.setProperty(
-      "--px",
-      ((event.clientX - bounds.left) / bounds.width - 0.5) * 9 + "px",
-    );
-    plate.style.setProperty(
-      "--py",
-      ((event.clientY - bounds.top) / bounds.height - 0.5) * 7 + "px",
-    );
-  });
-  plate.addEventListener("pointerleave", resetPlate);
-  reducedMotion.addEventListener("change", resetPlate);
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(({ target, isIntersecting }) => {
-        if (isIntersecting) {
-          target.classList.add("motion-cue");
-          observer.unobserve(target);
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
         }
-      });
+      }
     });
-    $$(".kicker").forEach((heading) => observer.observe(heading));
+    $$(".reveal").forEach((element) => observer.observe(element));
   }
 })();

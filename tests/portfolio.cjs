@@ -24,13 +24,27 @@ const fs = require("node:fs/promises");
     const all = (sel) => page.locator(sel);
     const eq = async (sel, attr, value) =>
       assert.equal(await all(sel).getAttribute(attr), value);
+    assert.equal(await all("#hero-title").textContent(), "Welcome.");
+    assert(await all(".hero #workspace .app-window").isVisible());
+    assert.deepEqual(
+      await all("main > section").evaluateAll((sections) =>
+        sections.map((section) => section.id || section.className),
+      ),
+      ["hero", "about", "work", "research"],
+    );
     await all('[data-lang="zh"]').click();
     await eq("html", "lang", "zh-CN");
+    assert.equal(await all("#research-title").textContent(), "研究记录");
+    assert.match(await all("#cursor-atelier .screenshot img").getAttribute("alt"), /光标/);
     await page.reload();
     await eq("html", "lang", "zh-CN");
     await all('[data-lang="en"]').click();
     await eq("html", "lang", "en");
     steps.push("Persisted Chinese / English language switch and metadata");
+    await all('.main-nav a[href="#contact"]').click();
+    await page.reload();
+    assert(await all("#panel-contact").isVisible());
+    steps.push("Original Welcome desktop, section order and direct contact route");
     await all('a[href="#workspace"][data-open-workspace="about"]')
       .first()
       .click();
@@ -54,7 +68,11 @@ const fs = require("node:fs/promises");
     );
     await all("#window-expand").click();
     await eq("#window-expand", "aria-pressed", "true");
+    await eq(".workspace", "role", "dialog");
+    await eq(".workspace", "aria-modal", "true");
     assert(await all(".site-footer").evaluate((e) => e.inert));
+    assert(await all("#research").evaluate((e) => e.inert));
+    assert(await all("#window-expand").evaluate((e) => !e.closest("[inert]")));
     await page.keyboard.press("Escape");
     await eq("#window-expand", "aria-pressed", "false");
     await all("#window-minimize").click();
@@ -79,7 +97,7 @@ const fs = require("node:fs/promises");
         value: () => Promise.reject(Error("test denial")),
       }),
     );
-    await all("footer .copy-email").click();
+    await all(".workspace .copy-email").click();
     assert.equal(
       await page.evaluate(() => getSelection().toString()),
       "hehehong2006@gmail.com",
@@ -103,6 +121,21 @@ const fs = require("node:fs/promises");
       await eq(".atelier-canvas", "data-cursor-color", color);
     }
     steps.push("All three cursor preview colors");
+    for (const shot of await all(".screenshot").all()) {
+      const summary = shot.locator("summary");
+      await summary.focus();
+      await page.keyboard.press("Enter");
+      const image = shot.locator("img");
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate((img) => img.decode());
+      assert(await image.isVisible());
+      assert.equal(await shot.locator("a").getAttribute("href"), await image.getAttribute("src"));
+      await summary.click();
+    }
+    assert.equal(await all('#cursor-atelier a[href$="/releases/tag/app-v0.2.0"]').count(), 1);
+    assert.equal(await all('#cursor-atelier a[href$="#readme"]').count(), 1);
+    steps.push("Project screenshots open with the keyboard and both version resources exist");
+    assert.equal(await all(".study summary").count(), 2);
     for (const summary of await all(".study summary").all()) {
       await summary.click();
       assert(await summary.evaluate((e) => e.parentElement.open));

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f3f2ea" />
+    <meta name="theme-color" content="#0b0d11" />
     <meta
       name="description"
       content="Haoyu Hong — Computer Science student at the University of Birmingham."
@@ -19,8 +19,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://ts1ngyun.github.io/" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=14df4ec591" />
+    <script src="script.js?v=634a22a19f" defer></script>
     <title>Haoyu Hong — Portfolio</title>
   </head>
   <body>
@@ -99,705 +99,54 @@
     </svg>
 
     <header class="site-header">
-      <div class="shell header-inner">
-        <a class="brand" href="#main"
-          ><span class="monogram" aria-hidden="true"></span>Haoyu Hong</a
+      <a class="brand" href="#" aria-label="Haoyu Hong home"
+        ><span class="brand-symbol">h<span>.</span></span
+        ><span>Haoyu Hong</span><span class="brand-label">PORTFOLIO</span></a
+      >
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about" data-en="About" data-zh="关于">About</a>
+        <a href="#work" data-en="Work" data-zh="作品">Work</a>
+        <a
+          href="#contact"
+          data-open-workspace="contact"
+          data-en="Contact"
+          data-zh="联系"
+          >Contact</a
         >
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="#work"><span data-en="Work" data-zh="作品">Work</span></a
-          ><a href="#research"
-            ><span data-en="Research" data-zh="研究">Research</span></a
-          ><a href="#about"
-            ><span data-en="Profile" data-zh="简介">Profile</span></a
-          ><a href="#contact"
-            ><span data-en="Contact" data-zh="联系">Contact</span></a
-          >
-        </nav>
-        <div class="language-switch" role="group" aria-label="Language">
-          <button data-lang="en" aria-pressed="true">EN</button
-          ><button data-lang="zh" aria-pressed="false">中</button>
-        </div>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Language">
+        <button type="button" lang="zh-CN" aria-label="中文" data-lang="zh" aria-pressed="false">中</button>
+        <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="true">EN</button>
       </div>
     </header>
+
     <main id="main">
-      <section class="hero shell" aria-labelledby="hero-title">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
         <div class="hero-copy">
-          <p class="overline">
-            <i class="index-mark"></i
-            ><span
-              data-en="Computer science / Portfolio"
-              data-zh="计算机科学 / 个人档案"
-              >Computer science / Portfolio</span
-            >
-          </p>
-          <h1 id="hero-title" lang="en">
-            Haoyu<br />
-            Hong<span>.</span>
-          </h1>
-          <p
-            data-en="Computer Science undergraduate at the University of Birmingham. I build software and study how it works."
-            data-zh="伯明翰大学计算机科学本科生。我开发软件，也研究软件运行的原理。"
-            class="hero-bio"
-          >
-            Computer Science undergraduate at the University of Birmingham. I
-            build software and study how it works.
-          </p>
+          <h1 id="hero-title" lang="en">Welcome.</h1>
           <div class="hero-actions">
-            <a class="primary" href="#work"
-              ><span data-en="Selected work" data-zh="精选作品"
-                >Selected work</span
-              ><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg
-            ></a>
-            <a class="quiet" href="https://github.com/Ts1ngyun"
-              >GitHub
-              <svg class="icon" aria-hidden="true">
-                <use href="#i-external" /></svg
-            ></a>
-          </div>
-        </div>
-        <figure class="plate">
-          <figcaption>
-            <span>FIG. 01</span
-            ><span data-en="Exploded assembly" data-zh="部件分解图"
-              >Exploded assembly</span
-            >
-          </figcaption>
-          <img
-            class="assembly"
-            src="assets/processor-study.svg"
-            fetchpriority="high"
-            width="645"
-            height="545"
-            alt="Exploded axonometric drawing of a heat sink, processor and circuit board"
-          />
-          <div class="plate-foot">
-            <span aria-hidden="true">＋</span
-            ><span
-              ><span
-                data-en="Heat sink / Processor / Mainboard"
-                data-zh="散热器 / 处理器 / 主板"
-                >Heat sink / Processor / Mainboard</span
-              ></span
-            ><span aria-hidden="true">＋</span>
-          </div>
-        </figure>
-      </section>
-      <div class="folio-strip">
-        <div class="shell">
-          <span
-            >BSc <i>/</i>
-            <span data-en="Computer Science" data-zh="计算机科学"
-              >Computer Science</span
-            ></span
-          ><span
-            ><span data-en="Birmingham, UK" data-zh="英国 · 伯明翰"
-              >Birmingham, UK</span
-            ></span
-          ><span>2025 — 2028</span>
-        </div>
-      </div>
-      <section class="work-section dark" id="work">
-        <div class="shell">
-          <p class="kicker">
-            <b>01</b>
-            <span data-en="Project files" data-zh="项目档案"
-              >Project files</span
-            >
-          </p>
-          <div class="section-head">
-            <h2 id="work-title">
-              <span data-en="Selected work" data-zh="精选作品"
-                >Selected work</span
-              >
-            </h2>
             <a
-              class="resource"
-              href="https://github.com/Ts1ngyun?tab=repositories"
-              ><span data-en="GitHub index" data-zh="GitHub 目录"
-                >GitHub index</span
-              >
-              <span aria-hidden="true">↗</span></a
-            >
-          </div>
-          <article class="project" id="cursor-atelier">
-            <div class="project-meta">
-              <span>SW–01</span
-              ><span
-                ><span
-                  data-en="Desktop / Web tool · v0.2.0"
-                  data-zh="桌面 / Web 工具 · v0.2.0"
-                  >Desktop / Web tool · v0.2.0</span
-                ></span
-              >
-            </div>
-            <div class="project-body">
-              <div class="project-copy">
-                <h3>
-                  Cursor<br />
-                  Atelier
-                </h3>
-                <p
-                  data-en="Turn an image or GIF into a Windows cursor. Set its hotspot, preview the animation and export a single cursor or an entire theme."
-                  data-zh="将图片或 GIF 制作成 Windows 光标。设置热点、预览动画，导出单个光标或整套主题。"
-                >
-                  Turn an image or GIF into a Windows cursor. Set its hotspot,
-                  preview the animation and export a single cursor or an entire
-                  theme.
-                </p>
-                <p class="stack">React · TypeScript · Canvas</p>
-                <div class="project-links">
-                  <a
-                    class="resource"
-                    href="https://github.com/Ts1ngyun/cursor-atelier"
-                    ><span data-en="Source" data-zh="源码">Source</span>
-                    <span aria-hidden="true">↗</span></a
-                  ><a
-                    class="resource"
-                    href="https://github.com/Ts1ngyun/cursor-atelier/releases/latest"
-                    ><span data-en="Release" data-zh="下载版本">Release</span>
-                    <span aria-hidden="true">↗</span></a
-                  ><a
-                    class="resource"
-                    href="https://github.com/Ts1ngyun/cursor-atelier#readme"
-                    ><span data-en="Documentation" data-zh="技术文档"
-                      >Documentation</span
-                    >
-                    <span aria-hidden="true">↗</span></a
-                  >
-                  <a class="resource" href="assets/cursor-atelier-v0.2.0.webp"
-                    ><span data-en="App screenshot" data-zh="应用截图"
-                      >App screenshot</span
-                    >
-                    <span aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </div>
-              <div class="cursor-visual">
-                <div class="atelier-window">
-                  <div class="atelier-toolbar">
-                    <span><i></i><i></i><i></i></span><span>Cursor Atelier</span
-                    ><svg class="icon"><use href="#i-spark" /></svg>
-                  </div>
-                  <div class="atelier-canvas" data-cursor-color="ice">
-                    <span class="canvas-coordinate">X 13 · Y 08</span>
-                    <div class="pointer-orbit">
-                      <span class="pointer-ghost"
-                        ><svg
-                          viewBox="0 0 80 100"
-                          class="atelier-pointer"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M13 8 65 51 43 55 56 81 43 88 30 62 13 78Z"
-                          /></svg></span
-                      ><svg
-                        viewBox="0 0 80 100"
-                        class="atelier-pointer"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M13 8 65 51 43 55 56 81 43 88 30 62 13 78Z"
-                        /></svg
-                      ><span class="hotspot-mark"></span
-                      ><span class="hotspot-label">HOTSPOT</span>
-                    </div>
-                    <span class="canvas-format">.cur <span>↔</span> .ani</span
-                    ><span class="canvas-dimensions">64 × 64</span>
-                  </div>
-                  <div class="atelier-options">
-                    <span
-                      data-en="A color of your own"
-                      data-zh="选一抹自己的颜色"
-                      >A color of your own</span
-                    >
-                    <div
-                      class="cursor-swatches"
-                      role="group"
-                      aria-label="Cursor preview color"
-                    >
-                      <button
-                        type="button"
-                        data-cursor-swatch="ice"
-                        aria-label="Ice blue"
-                        aria-pressed="true"
-                      ></button
-                      ><button
-                        type="button"
-                        data-cursor-swatch="rose"
-                        aria-label="Rose pink"
-                        aria-pressed="false"
-                      ></button
-                      ><button
-                        type="button"
-                        data-cursor-swatch="sage"
-                        aria-label="Sage green"
-                        aria-pressed="false"
-                      ></button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-          <article class="web-project">
-            <div class="project-meta">
-              <span>SW–02</span
-              ><span
-                ><span
-                  data-en="Live on GitHub Pages"
-                  data-zh="已上线 GitHub Pages"
-                  >Live on GitHub Pages</span
-                ></span
-              >
-            </div>
-            <div class="web-body">
-              <a class="archive-preview" href="assets/workspace-archive.webp"
-                ><img
-                  src="assets/workspace-archive.webp"
-                  width="850"
-                  height="563"
-                  alt="Original portfolio workspace with city wallpaper"
-                  loading="lazy"
-                /><span
-                  class="archive-caption"
-                  data-en="Archive image · original workspace"
-                  data-zh="存档截图 · 原版工作空间"
-                  >Archive image · original workspace</span
-                ></a
-              >
-              <div>
-                <h3>
-                  <span data-en="Personal workspace" data-zh="个人工作空间"
-                    >Personal workspace</span
-                  >
-                </h3>
-                <p
-                  data-en="A bilingual portfolio with a miniature desktop, keyboard navigation and interactive exhibits."
-                  data-zh="双语个人网站，内置微型桌面、键盘导航与互动展品。"
-                >
-                  A bilingual portfolio with a miniature desktop, keyboard
-                  navigation and interactive exhibits.
-                </p>
-                <p class="stack">HTML · CSS · JavaScript</p>
-                <div class="project-links">
-                  <a
-                    class="resource"
-                    href="#workspace"
-                    data-open-workspace="about"
-                    ><span data-en="Open workspace" data-zh="打开工作空间"
-                      >Open workspace</span
-                    >
-                    ↓</a
-                  ><a
-                    class="resource"
-                    href="https://github.com/Ts1ngyun/Ts1ngyun.github.io"
-                    ><span data-en="Source" data-zh="源码">Source</span>
-                    <span aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="research shell" id="research">
-        <p class="kicker">
-          <b>02</b>
-          <span data-en="Independent studies" data-zh="独立研究"
-            >Independent studies</span
-          >
-        </p>
-        <div class="section-head">
-          <h2>
-            <span data-en="Research archive" data-zh="研究档案"
-              >Research archive</span
-            >
-          </h2>
-        </div>
-        <article class="study">
-          <div class="study-index">
-            <span>R–01</span
-            ><span data-en="Software testing" data-zh="软件测试"
-              >Software testing</span
-            >
-          </div>
-          <div class="study-body">
-            <h3>
-              <span data-en="CI Retry Evidence" data-zh="CI 重试证据"
-                >CI Retry Evidence</span
-              >
-            </h3>
-            <p
-              data-en="How do missing retry outcomes change comparisons between test-selection strategies? The study combines a model-specific bound with production CI archives."
-              data-zh="缺失的重试结果会怎样改变测试选择策略之间的比较？本研究结合特定模型中的界限与生产环境 CI 归档进行分析。"
-            >
-              How do missing retry outcomes change comparisons between
-              test-selection strategies? The study combines a model-specific
-              bound with production CI archives.
-            </p>
-            <p class="status">
-              <span
-                data-en="Independent study · No external peer review"
-                data-zh="独立研究 · 未经外部同行评审"
-                >Independent study · No external peer review</span
-              >
-            </p>
-            <details>
-              <summary>
-                <span data-en="Findings &amp; materials" data-zh="结论与材料"
-                  >Findings &amp; materials</span
-                >
-              </summary>
-              <p class="citation-title" lang="en">
-                CI Retry Evidence: Identifying test selection comparisons from
-                archived CI reports
-              </p>
-              <p
-                data-en="Across 95 project-days, the archived counts and budgets ruled out a reversal at the prescribed margin of one capture per thousand on both sides."
-                data-zh="在 95 个项目日中，根据归档计数和预算，两侧均取每千次一次捕获的预设界限时，可以排除反转。"
-              >
-                Across 95 project-days, the archived counts and budgets ruled
-                out a reversal at the prescribed margin of one capture per
-                thousand on both sides.
-              </p>
-              <div class="project-links">
-                <a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence"
-                  ><span data-en="Repository" data-zh="仓库">Repository</span>
-                  <span aria-hidden="true">↗</span></a
-                ><a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence/blob/HEAD/REPRODUCIBILITY.md"
-                  ><span data-en="Reproduce" data-zh="复现说明">Reproduce</span>
-                  <span aria-hidden="true">↗</span></a
-                ><a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence/blob/HEAD/STUDY-UPDATE.md"
-                  ><span data-en="Study" data-zh="研究全文">Study</span>
-                  <span aria-hidden="true">↗</span></a
-                >
-              </div>
-            </details>
-          </div>
-        </article>
-        <article class="study">
-          <div class="study-index">
-            <span>R–02</span
-            ><span data-en="Formal verification" data-zh="形式化验证"
-              >Formal verification</span
-            >
-          </div>
-          <div class="study-body">
-            <h3>
-              <span data-en="Extremal stack sorting" data-zh="极值栈排序"
-                >Extremal stack sorting</span
-              >
-            </h3>
-            <p
-              data-en="A quotient-word proof and Lean verification of extremality for the (123,132)-avoiding stack. The manuscript relates the argument to earlier public solutions."
-              data-zh="针对避开 (123,132) 的栈，通过商词证明与 Lean 形式化验证研究极值性。手稿对照了此前公开的解法。"
-            >
-              A quotient-word proof and Lean verification of extremality for the
-              (123,132)-avoiding stack. The manuscript relates the argument to
-              earlier public solutions.
-            </p>
-            <p class="status">
-              <span
-                data-en="Research manuscript · External submission pending"
-                data-zh="研究手稿 · 尚待对外提交"
-                >Research manuscript · External submission pending</span
-              >
-            </p>
-            <details>
-              <summary>
-                <span data-en="Findings &amp; materials" data-zh="结论与材料"
-                  >Findings &amp; materials</span
-                >
-              </summary>
-              <p class="citation-title" lang="en">
-                A quotient-word proof and Lean verification of extremality for
-                the (123,132)-avoiding stack
-              </p>
-              <p
-                data-en="At order 2m there are m+1 times as many extremal inputs as at order 2m−1. The repository includes a kernel-checked proof, experiments and attribution to prior work."
-                data-zh="在阶数 2m，极值输入数量是阶数 2m−1 的 m+1 倍。仓库提供内核检查过的证明、实验与相关前人工作的说明。"
-              >
-                At order 2m there are m+1 times as many extremal inputs as at
-                order 2m−1. The repository includes a kernel-checked proof,
-                experiments and attribution to prior work.
-              </p>
-              <div class="project-links">
-                <a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality"
-                  ><span data-en="Repository" data-zh="仓库">Repository</span>
-                  <span aria-hidden="true">↗</span></a
-                ><a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality/blob/HEAD/REPRODUCIBILITY.md"
-                  ><span data-en="Reproduce" data-zh="复现说明">Reproduce</span>
-                  <span aria-hidden="true">↗</span></a
-                ><a
-                  class="resource"
-                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality/blob/HEAD/research/M06-extremal-stack-sorting/manuscript/paper.pdf"
-                  ><span data-en="Study" data-zh="研究全文">Study</span>
-                  <span aria-hidden="true">↗</span></a
-                >
-              </div>
-            </details>
-          </div>
-        </article>
-      </section>
-      <section id="about" class="profile-section">
-        <div class="shell">
-          <p class="kicker">
-            <b>03</b>
-            <span data-en="Profile &amp; practice" data-zh="个人简介与实践"
-              >Profile &amp; practice</span
-            >
-          </p>
-          <div class="section-head">
-            <h2 id="about-title">
-              <span data-en="Field notes" data-zh="个人手记">Field notes</span>
-            </h2>
-          </div>
-          <div class="profile-layout">
-            <div class="bio">
-              <img
-                src="assets/avatar.webp"
-                width="72"
-                height="72"
-                alt=""
-                loading="lazy"
-              />
-              <h3>
-                <span data-en="About Haoyu" data-zh="关于 Haoyu"
-                  >About Haoyu</span
-                >
-              </h3>
-              <p
-                data-en="I moved to the UK after six years at Beijing 21CIS. Alongside studying computer science, I spend my time taking photographs and drawing."
-                data-zh="在北京二十一世纪度过六年后，我前往英国攻读计算机科学。学习之余，我喜欢摄影与绘画。"
-              >
-                I moved to the UK after six years at Beijing 21CIS. Alongside
-                studying computer science, I spend my time taking photographs
-                and drawing.
-              </p>
-              <a class="resource" href="#workspace" data-open-workspace="about"
-                ><span data-en="Full profile" data-zh="完整个人档案"
-                  >Full profile</span
-                >
-                ↓</a
-              >
-            </div>
-            <div class="languages">
-              <h3>
-                <span data-en="Programming languages" data-zh="编程语言"
-                  >Programming languages</span
-                >
-              </h3>
-              <div class="life-exhibit reveal">
-                <div class="building-scene" aria-hidden="true">
-                  <div class="scene-halo"></div>
-                  <div class="scene-grid"></div>
-                  <div class="building-shadow"></div>
-                  <div class="building-position">
-                    <div
-                      class="life-building"
-                      id="life-building"
-                      style="--building-turn: -25deg"
-                    >
-                      <div
-                        class="building-face face-java"
-                        style="--face-angle: 0deg"
-                      >
-                        <div class="facade-cornice"></div>
-                        <div class="attic-windows"><i></i><i></i><i></i></div>
-                        <div class="facade-sign"><h3>Java</h3></div>
-                        <div class="language-window">
-                          <strong class="language-glyph">J</strong
-                          ><code
-                            >System.out.println(<br />&nbsp;&nbsp;"Hello,
-                            world."<br />);</code
-                          >
-                        </div>
-                        <div class="facade-ground">
-                          <span class="shop-number">01</span
-                          ><span class="shop-door"><i></i></span
-                          ><span class="shop-planter"
-                            ><i></i><i></i><i></i
-                          ></span>
-                        </div>
-                      </div>
-                      <div
-                        class="building-face face-python"
-                        style="--face-angle: 90deg"
-                      >
-                        <div class="facade-cornice"></div>
-                        <div class="attic-windows"><i></i><i></i><i></i></div>
-                        <div class="facade-sign"><h3>Python</h3></div>
-                        <div class="language-window">
-                          <strong class="language-glyph">Py</strong
-                          ><code
-                            >print(<br />&nbsp;&nbsp;"Hello, world."<br />)</code
-                          >
-                        </div>
-                        <div class="facade-ground">
-                          <span class="shop-number">02</span
-                          ><span class="shop-door"><i></i></span
-                          ><span class="shop-planter"
-                            ><i></i><i></i><i></i
-                          ></span>
-                        </div>
-                      </div>
-                      <div
-                        class="building-face face-cpp"
-                        style="--face-angle: 180deg"
-                      >
-                        <div class="facade-cornice"></div>
-                        <div class="attic-windows"><i></i><i></i><i></i></div>
-                        <div class="facade-sign"><h3>C++</h3></div>
-                        <div class="language-window">
-                          <strong class="language-glyph">C++</strong
-                          ><code
-                            >std::cout<br />&nbsp;&nbsp;&lt;&lt; "Hello,
-                            world."<br />&nbsp;&nbsp;&lt;&lt; std::endl;</code
-                          >
-                        </div>
-                        <div class="facade-ground">
-                          <span class="shop-number">03</span
-                          ><span class="shop-door"><i></i></span
-                          ><span class="shop-planter"
-                            ><i></i><i></i><i></i
-                          ></span>
-                        </div>
-                      </div>
-                      <div
-                        class="building-face face-javascript"
-                        style="--face-angle: 270deg"
-                      >
-                        <div class="facade-cornice"></div>
-                        <div class="attic-windows"><i></i><i></i><i></i></div>
-                        <div class="facade-sign"><h3>JavaScript</h3></div>
-                        <div class="language-window">
-                          <strong class="language-glyph">JS</strong
-                          ><code
-                            >console.log(<br />&nbsp;&nbsp;"Hello, world."<br />);</code
-                          >
-                        </div>
-                        <div class="facade-ground">
-                          <span class="shop-number">04</span
-                          ><span class="shop-door"><i></i></span
-                          ><span class="shop-planter"
-                            ><i></i><i></i><i></i
-                          ></span>
-                        </div>
-                      </div>
-                      <div class="building-roof">
-                        <span class="roof-lines"></span
-                        ><span class="roof-skylight"></span
-                        ><span class="roof-wordmark">&lt;/&gt;</span>
-                      </div>
-                      <div class="building-plinth"></div>
-                      <div class="plinth-edge" style="--face-angle: 0deg"></div>
-                      <div
-                        class="plinth-edge"
-                        style="--face-angle: 90deg"
-                      ></div>
-                      <div
-                        class="plinth-edge"
-                        style="--face-angle: 180deg"
-                      ></div>
-                      <div
-                        class="plinth-edge"
-                        style="--face-angle: 270deg"
-                      ></div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  class="building-controls"
-                  role="group"
-                  aria-label="Rotate the building"
-                  aria-controls="life-building"
-                >
-                  <button
-                    type="button"
-                    class="rotate-button"
-                    data-rotate="-1"
-                    aria-label="Rotate left"
-                  >
-                    <svg class="icon"><use href="#i-arrow" /></svg>
-                  </button>
-                  <div class="building-selector">
-                    <button
-                      type="button"
-                      class="building-stop"
-                      data-face="0"
-                      aria-pressed="true"
-                      aria-controls="life-building"
-                    >
-                      <span class="stop-number">01</span
-                      ><span>Java</span></button
-                    ><button
-                      type="button"
-                      class="building-stop"
-                      data-face="1"
-                      aria-pressed="false"
-                      aria-controls="life-building"
-                    >
-                      <span class="stop-number">02</span
-                      ><span>Python</span></button
-                    ><button
-                      type="button"
-                      class="building-stop"
-                      data-face="2"
-                      aria-pressed="false"
-                      aria-controls="life-building"
-                    >
-                      <span class="stop-number">03</span
-                      ><span>C++</span></button
-                    ><button
-                      type="button"
-                      class="building-stop"
-                      data-face="3"
-                      aria-pressed="false"
-                      aria-controls="life-building"
-                    >
-                      <span class="stop-number">04</span><span>JavaScript</span>
-                    </button>
-                  </div>
-                  <button
-                    type="button"
-                    class="rotate-button"
-                    data-rotate="1"
-                    aria-label="Rotate right"
-                  >
-                    <svg class="icon"><use href="#i-arrow" /></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
+              class="button button-primary"
+              href="#workspace"
+              data-open-workspace="about"
+              ><svg class="icon"><use href="#i-terminal" /></svg
+              ><span data-en="Workspace" data-zh="工作空间">Workspace</span
+              ><svg class="icon arrow-down"><use href="#i-down" /></svg
+            ></a>
+            <a
+              class="button button-quiet"
+              href="https://github.com/Ts1ngyun"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span>GitHub</span
+              ><svg class="icon"><use href="#i-external" /></svg
+            ></a>
           </div>
         </div>
-      </section>
-      <section class="directory shell">
-        <div class="directory-intro">
-          <p class="kicker">
-            <b>04</b>
-            <span data-en="Interactive directory" data-zh="交互式目录"
-              >Interactive directory</span
-            >
-          </p>
-          <h2><span data-en="Workspace" data-zh="工作空间">Workspace</span></h2>
-        </div>
+
         <div class="workspace-wrap" id="workspace">
-          <div
-            class="workspace"
-            role="region"
-            aria-label="Interactive personal workspace"
-          >
+          <div id="contact" class="workspace" role="region" aria-label="Interactive personal workspace">
             <div class="desktop-menubar">
               <span class="desktop-brand"
                 ><svg class="icon"><use href="#i-terminal" /></svg
@@ -810,7 +159,7 @@
                 ></span
               ><span class="desktop-time"
                 ><span class="menubar-detail">Birmingham</span
-                ><span id="workspace-clock"></span
+                ><time id="workspace-clock"></time
               ></span>
             </div>
             <div class="desktop-area">
@@ -821,6 +170,7 @@
                       class="traffic close"
                       type="button"
                       id="window-close"
+                      aria-controls="app-window"
                       aria-label="Close workspace window"
                       title="Close window"
                     >
@@ -830,6 +180,7 @@
                       class="traffic minimize"
                       type="button"
                       id="window-minimize"
+                      aria-controls="window-body"
                       aria-label="Minimize workspace window"
                       title="Minimize window"
                       aria-expanded="true"
@@ -857,7 +208,7 @@
                     <div class="sidebar-profile">
                       <img
                         src="assets/avatar.webp"
-                        alt="Haoyu’s avatar"
+                        alt=""
                         width="38"
                         height="38"
                       /><span
@@ -953,10 +304,7 @@
                         data-en="I’m an undergraduate student who moved to the UK to study after spending six years at Beijing 21CIS. I’m passionate about everything related to computers, and my hobbies are photography and drawing."
                         data-zh="本科在读大学生，在北京二十一世纪度过了六年后前往英国求学。热衷有关计算机的一切，爱好是摄影和绘画。梦想是有一天能带着相机，和喜欢的人一起环游世界（其实是白日梦）。"
                       >
-                        I’m an undergraduate student who moved to the UK to
-                        study after spending six years at Beijing 21CIS. I’m
-                        passionate about everything related to computers, and my
-                        hobbies are photography and drawing.
+                        I’m an undergraduate student who moved to the UK to study after spending six years at Beijing 21CIS. I’m passionate about everything related to computers, and my hobbies are photography and drawing.
                       </p>
                       <div class="profile-facts">
                         <div>
@@ -1129,45 +477,554 @@
           </div>
         </div>
       </section>
-    </main>
-    <footer class="site-footer dark" id="contact">
-      <div class="shell">
-        <p class="kicker">
-          <b>05</b> <span data-en="Contact" data-zh="联系方式">Contact</span>
-        </p>
-        <div class="contact-main">
-          <h2>
-            <span data-en="Get in touch" data-zh="联系我">Get in touch</span>
-          </h2>
-          <div class="contact-links">
-            <div class="email-bar">
-              <a href="mailto:hehehong2006@gmail.com">hehehong2006@gmail.com</a
-              ><button class="copy-email" aria-label="Copy email address">
-                <svg class="icon" aria-hidden="true">
-                  <use href="#i-copy" />
-                </svg>
-              </button>
-            </div>
-            <div class="project-links">
-              <a class="resource" href="https://github.com/Ts1ngyun"
-                ><span data-en="GitHub" data-zh="GitHub">GitHub</span>
-                <span aria-hidden="true">↗</span></a
-              ><a
-                class="resource"
-                href="https://www.linkedin.com/in/haoyuhong2006/"
-                ><span data-en="LinkedIn" data-zh="领英">LinkedIn</span>
-                <span aria-hidden="true">↗</span></a
-              >
-            </div>
+
+      <section
+        class="about-section section-container life-section"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="work-heading reveal">
+          <div>
+            <p
+              class="eyebrow"
+              data-en="01 / PROFESSIONAL SKILLS"
+              data-zh="01 / 专业技能"
+            >
+              01 / PROFESSIONAL SKILLS
+            </p>
+            <h2
+              id="about-title"
+              data-en="Programming Languages"
+              data-zh="编程语言"
+            >
+              Programming Languages
+            </h2>
           </div>
         </div>
-        <div class="copyright">
-          <span>© <span id="copyright-year">2026</span> Haoyu Hong</span
-          ><a class="back-top" href="#main"
-            ><span data-en="Back to top" data-zh="返回顶部">Back to top</span>
-            ↑</a
+        <div class="life-exhibit reveal">
+          <div class="building-scene" aria-hidden="true">
+            <div class="scene-halo"></div>
+            <div class="scene-grid"></div>
+            <div class="building-shadow"></div>
+            <div class="building-position">
+              <div
+                class="life-building"
+                id="life-building"
+                style="--building-turn: -25deg"
+              >
+                <div class="building-face face-java" style="--face-angle: 0deg">
+                  <div class="facade-cornice"></div>
+                  <div class="attic-windows"><i></i><i></i><i></i></div>
+                  <div class="facade-sign"><h3>Java</h3></div>
+                  <div class="language-window">
+                    <strong class="language-glyph">J</strong
+                    ><code
+                      >System.out.println(<br />&nbsp;&nbsp;"Hello, world."<br />);</code
+                    >
+                  </div>
+                  <div class="facade-ground">
+                    <span class="shop-number">01</span
+                    ><span class="shop-door"><i></i></span
+                    ><span class="shop-planter"><i></i><i></i><i></i></span>
+                  </div>
+                </div>
+                <div
+                  class="building-face face-python"
+                  style="--face-angle: 90deg"
+                >
+                  <div class="facade-cornice"></div>
+                  <div class="attic-windows"><i></i><i></i><i></i></div>
+                  <div class="facade-sign"><h3>Python</h3></div>
+                  <div class="language-window">
+                    <strong class="language-glyph">Py</strong
+                    ><code>print(<br />&nbsp;&nbsp;"Hello, world."<br />)</code>
+                  </div>
+                  <div class="facade-ground">
+                    <span class="shop-number">02</span
+                    ><span class="shop-door"><i></i></span
+                    ><span class="shop-planter"><i></i><i></i><i></i></span>
+                  </div>
+                </div>
+                <div
+                  class="building-face face-cpp"
+                  style="--face-angle: 180deg"
+                >
+                  <div class="facade-cornice"></div>
+                  <div class="attic-windows"><i></i><i></i><i></i></div>
+                  <div class="facade-sign"><h3>C++</h3></div>
+                  <div class="language-window">
+                    <strong class="language-glyph">C++</strong
+                    ><code
+                      >std::cout<br />&nbsp;&nbsp;&lt;&lt; "Hello, world."<br />&nbsp;&nbsp;&lt;&lt;
+                      std::endl;</code
+                    >
+                  </div>
+                  <div class="facade-ground">
+                    <span class="shop-number">03</span
+                    ><span class="shop-door"><i></i></span
+                    ><span class="shop-planter"><i></i><i></i><i></i></span>
+                  </div>
+                </div>
+                <div
+                  class="building-face face-javascript"
+                  style="--face-angle: 270deg"
+                >
+                  <div class="facade-cornice"></div>
+                  <div class="attic-windows"><i></i><i></i><i></i></div>
+                  <div class="facade-sign"><h3>JavaScript</h3></div>
+                  <div class="language-window">
+                    <strong class="language-glyph">JS</strong
+                    ><code
+                      >console.log(<br />&nbsp;&nbsp;"Hello, world."<br />);</code
+                    >
+                  </div>
+                  <div class="facade-ground">
+                    <span class="shop-number">04</span
+                    ><span class="shop-door"><i></i></span
+                    ><span class="shop-planter"><i></i><i></i><i></i></span>
+                  </div>
+                </div>
+                <div class="building-roof">
+                  <span class="roof-lines"></span
+                  ><span class="roof-skylight"></span
+                  ><span class="roof-wordmark">&lt;/&gt;</span>
+                </div>
+                <div class="building-plinth"></div>
+                <div class="plinth-edge" style="--face-angle: 0deg"></div>
+                <div class="plinth-edge" style="--face-angle: 90deg"></div>
+                <div class="plinth-edge" style="--face-angle: 180deg"></div>
+                <div class="plinth-edge" style="--face-angle: 270deg"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="building-controls"
+            role="group"
+            aria-label="Rotate the building"
+            aria-controls="life-building"
           >
+            <button
+              type="button"
+              class="rotate-button"
+              data-rotate="-1"
+              aria-label="Rotate left"
+            >
+              <svg class="icon"><use href="#i-arrow" /></svg>
+            </button>
+            <div class="building-selector">
+              <button
+                type="button"
+                class="building-stop"
+                data-face="0"
+                aria-pressed="true"
+                aria-controls="life-building"
+              >
+                <span class="stop-number">01</span><span>Java</span></button
+              ><button
+                type="button"
+                class="building-stop"
+                data-face="1"
+                aria-pressed="false"
+                aria-controls="life-building"
+              >
+                <span class="stop-number">02</span><span>Python</span></button
+              ><button
+                type="button"
+                class="building-stop"
+                data-face="2"
+                aria-pressed="false"
+                aria-controls="life-building"
+              >
+                <span class="stop-number">03</span><span>C++</span></button
+              ><button
+                type="button"
+                class="building-stop"
+                data-face="3"
+                aria-pressed="false"
+                aria-controls="life-building"
+              >
+                <span class="stop-number">04</span><span>JavaScript</span>
+              </button>
+            </div>
+            <button
+              type="button"
+              class="rotate-button"
+              data-rotate="1"
+              aria-label="Rotate right"
+            >
+              <svg class="icon"><use href="#i-arrow" /></svg>
+            </button>
+          </div>
         </div>
+      </section>
+
+      <section
+        class="work-section section-container"
+        id="work"
+        aria-labelledby="work-title"
+      >
+        <div class="work-heading reveal">
+          <div>
+            <p
+              class="eyebrow"
+              data-en="02 / SELECTED WORK"
+              data-zh="02 / 我的作品"
+            >
+              02 / SELECTED WORK
+            </p>
+            <h2 id="work-title" data-en="Projects" data-zh="个人作品">
+              Projects
+            </h2>
+          </div>
+          <a
+            class="text-link"
+            href="https://github.com/Ts1ngyun?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span data-en="More on GitHub" data-zh="在 GitHub 查看更多"
+              >More on GitHub</span
+            ><svg class="icon"><use href="#i-external" /></svg
+          ></a>
+        </div>
+        <article class="featured-project reveal">
+          <div class="project-visual">
+            <img
+              src="assets/background.webp"
+              alt="City skyline wallpaper from the original personal website"
+              width="2048"
+              height="1016"
+              loading="lazy"
+            />
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-toolbar">
+                <i></i><i></i><i></i><span>haoyu / personal website</span>
+              </div>
+              <div class="preview-main">
+                <span class="preview-monogram">h<span>.</span></span
+                ><span class="preview-label">A PERSONAL SPACE ON THE WEB</span
+                ><strong>Then,<br /><span>toward tomorrow.</span></strong
+                ><span class="preview-button"
+                  >Hello, world. <svg class="icon"><use href="#i-arrow" /></svg
+                ></span>
+              </div>
+            </div>
+            <span class="project-visual-label">DESIGN & DEVELOPMENT</span>
+          </div>
+          <div class="project-description">
+            <span class="project-index">001 <span>/</span> WEB EXPERIENCE</span>
+            <h3 data-en="Personal Website" data-zh="个人网站">
+              Personal Website
+            </h3>
+            <p
+              data-en="A little world of my own, with space for ideas yet to come."
+              data-zh="为自己打造一片小天地，为尚未出现的想法留一处空间。"
+            >
+              A little world of my own, with space for ideas yet to come.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a
+              class="text-link"
+              href="https://github.com/Ts1ngyun/Ts1ngyun.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg class="icon"><use href="#i-github" /></svg
+              ><span data-en="Explore the source" data-zh="查看源代码"
+                >Explore the source</span
+              ><svg class="icon"><use href="#i-external" /></svg
+            ></a>
+            <details class="screenshot">
+              <summary><span data-en="Workspace screenshot" data-zh="工作空间截图">Workspace screenshot</span></summary>
+              <a href="assets/workspace-archive.webp">
+                <img src="assets/workspace-archive.webp" alt="The About me window over the city wallpaper" data-alt-en="The About me window over the city wallpaper" data-alt-zh="城市壁纸上的个人介绍窗口" width="850" height="563" loading="lazy" />
+                <span data-en="Open full-size image" data-zh="查看原图">Open full-size image</span>
+              </a>
+            </details>
+          </div>
+        </article>
+        <article
+          class="featured-project cursor-project reveal"
+          id="cursor-atelier"
+        >
+          <div class="project-description">
+            <span class="project-index">002 <span>/</span> CREATIVE TOOL</span>
+            <h3>
+              Cursor Atelier<span
+                class="project-subtitle"
+                data-en="Custom Cursors"
+                data-zh="自定义光标"
+                >Custom Cursors</span
+              >
+            </h3>
+            <p
+              data-en="Turn images and GIFs into your own Windows cursors. Fine-tune the hotspot, preview the animation, and export a single cursor or a complete theme."
+              data-zh="把图片和 GIF 变成自己的 Windows 光标。调整热点、预览动画，再导出单个光标或整套主题。"
+            >
+              Turn images and GIFs into your own Windows cursors. Fine-tune the
+              hotspot, preview the animation, and export a single cursor or a
+              complete theme.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>TypeScript</span><span>Canvas</span
+              ><span>CUR / ANI</span>
+            </div>
+            <a
+              class="text-link"
+              href="https://github.com/Ts1ngyun/cursor-atelier"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg class="icon"><use href="#i-github" /></svg
+              ><span data-en="Explore Cursor Atelier" data-zh="探索光标工作室"
+                >Explore Cursor Atelier</span
+              ><svg class="icon"><use href="#i-external" /></svg
+            ></a>
+            <div class="resource-links">
+              <a class="text-link" href="https://github.com/Ts1ngyun/cursor-atelier/releases/tag/app-v0.2.0"><span data-en="Release v0.2.0" data-zh="v0.2.0 发布记录">Release v0.2.0</span></a>
+              <a class="text-link" href="https://github.com/Ts1ngyun/cursor-atelier#readme"><span data-en="Documentation" data-zh="使用文档">Documentation</span></a>
+            </div>
+            <details class="screenshot">
+              <summary><span data-en="Editor screenshot" data-zh="编辑器截图">Editor screenshot</span></summary>
+              <a href="assets/cursor-atelier-v0.2.0.webp">
+                <img src="assets/cursor-atelier-v0.2.0.webp" alt="Cursor Atelier v0.2.0 with the portfolio pointer open in its editor" data-alt-en="Cursor Atelier v0.2.0 with the portfolio pointer open in its editor" data-alt-zh="Cursor Atelier v0.2.0 编辑器中打开了本页的光标图案" width="1170" height="771" loading="lazy" />
+                <span data-en="Open full-size image" data-zh="查看原图">Open full-size image</span>
+              </a>
+            </details>
+          </div>
+          <div class="cursor-visual">
+            <div class="atelier-window">
+              <div class="atelier-toolbar">
+                <span><i></i><i></i><i></i></span><span>Cursor Atelier</span
+                ><svg class="icon"><use href="#i-spark" /></svg>
+              </div>
+              <div class="atelier-canvas" data-cursor-color="ice">
+                <span class="canvas-coordinate">X 13 · Y 08</span>
+                <div class="pointer-orbit">
+                  <span class="pointer-ghost"
+                    ><svg
+                      viewBox="0 0 80 100"
+                      class="atelier-pointer"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M13 8 65 51 43 55 56 81 43 88 30 62 13 78Z"
+                      /></svg></span
+                  ><svg
+                    viewBox="0 0 80 100"
+                    class="atelier-pointer"
+                    aria-hidden="true"
+                  >
+                    <path d="M13 8 65 51 43 55 56 81 43 88 30 62 13 78Z" /></svg
+                  ><span class="hotspot-mark"></span
+                  ><span class="hotspot-label">HOTSPOT</span>
+                </div>
+                <span class="canvas-format">.cur <span>↔</span> .ani</span
+                ><span class="canvas-dimensions">64 × 64</span>
+              </div>
+              <div class="atelier-options">
+                <span data-en="A color of your own" data-zh="选一抹自己的颜色"
+                  >A color of your own</span
+                >
+                <div
+                  class="cursor-swatches"
+                  role="group"
+                  aria-label="Cursor preview color"
+                >
+                  <button
+                    type="button"
+                    data-cursor-swatch="ice"
+                    aria-label="Ice blue"
+                    aria-pressed="true"
+                  ></button
+                  ><button
+                    type="button"
+                    data-cursor-swatch="rose"
+                    aria-label="Rose pink"
+                    aria-pressed="false"
+                  ></button
+                  ><button
+                    type="button"
+                    data-cursor-swatch="sage"
+                    aria-label="Sage green"
+                    aria-pressed="false"
+                  ></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <p class="work-note reveal">
+          <svg class="icon"><use href="#i-spark" /></svg
+          ><span data-en="Generating new ideas..." data-zh="新点子生成中..."
+            >Generating new ideas...</span
+          >
+        </p>
+      </section>
+      <section id="research" class="research-section section-container" aria-labelledby="research-title">
+        <div class="work-heading reveal">
+          <div>
+            <p class="eyebrow" data-en="03 / INDEPENDENT STUDIES" data-zh="03 / 独立研究">03 / INDEPENDENT STUDIES</p>
+            <h2 id="research-title" data-en="Research" data-zh="研究记录">Research</h2>
+          </div>
+        </div>
+        <article class="study">
+          <div class="study-index">
+            <span data-en="Software testing" data-zh="软件测试"
+              >Software testing</span
+            >
+          </div>
+          <div class="study-body">
+            <h3>
+              <span data-en="CI Retry Evidence" data-zh="CI 重试证据"
+                >CI Retry Evidence</span
+              >
+            </h3>
+            <p
+              data-en="How do missing retry outcomes change comparisons between test-selection strategies? The study combines a model-specific bound with production CI archives."
+              data-zh="缺失的重试结果会怎样改变测试选择策略之间的比较？本研究结合特定模型中的界限与生产环境 CI 归档进行分析。"
+            >
+              How do missing retry outcomes change comparisons between
+              test-selection strategies? The study combines a model-specific
+              bound with production CI archives.
+            </p>
+            <p class="status">
+              <span
+                data-en="Independent study · No external peer review"
+                data-zh="独立研究 · 未经外部同行评审"
+                >Independent study · No external peer review</span
+              >
+            </p>
+            <details>
+              <summary>
+                <span data-en="Findings &amp; materials" data-zh="结论与材料"
+                  >Findings &amp; materials</span
+                >
+              </summary>
+              <p class="citation-title" lang="en">
+                CI Retry Evidence: Identifying test selection comparisons from
+                archived CI reports
+              </p>
+              <p
+                data-en="Across 95 project-days, the archived counts and budgets ruled out a reversal at the prescribed margin of one capture per thousand on both sides."
+                data-zh="在 95 个项目日中，根据归档计数和预算，两侧均取每千次一次捕获的预设界限时，可以排除反转。"
+              >
+                Across 95 project-days, the archived counts and budgets ruled
+                out a reversal at the prescribed margin of one capture per
+                thousand on both sides.
+              </p>
+              <div class="resource-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence"
+                  ><span data-en="Repository" data-zh="仓库">Repository</span>
+                  <span aria-hidden="true">↗</span></a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence/blob/HEAD/REPRODUCIBILITY.md"
+                  ><span data-en="Reproduce" data-zh="复现说明">Reproduce</span>
+                  <span aria-hidden="true">↗</span></a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/CI-Retry-Evidence/blob/HEAD/STUDY-UPDATE.md"
+                  ><span data-en="Study" data-zh="研究全文">Study</span>
+                  <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="study">
+          <div class="study-index">
+            <span data-en="Formal verification" data-zh="形式化验证"
+              >Formal verification</span
+            >
+          </div>
+          <div class="study-body">
+            <h3>
+              <span data-en="Extremal stack sorting" data-zh="极值栈排序"
+                >Extremal stack sorting</span
+              >
+            </h3>
+            <p
+              data-en="A quotient-word proof and Lean verification of extremality for the (123,132)-avoiding stack. The manuscript relates the argument to earlier public solutions."
+              data-zh="针对避开 (123,132) 的栈，通过商词证明与 Lean 形式化验证研究极值性。手稿对照了此前公开的解法。"
+            >
+              A quotient-word proof and Lean verification of extremality for the
+              (123,132)-avoiding stack. The manuscript relates the argument to
+              earlier public solutions.
+            </p>
+            <p class="status">
+              <span
+                data-en="Research manuscript · External submission pending"
+                data-zh="研究手稿 · 尚待对外提交"
+                >Research manuscript · External submission pending</span
+              >
+            </p>
+            <details>
+              <summary>
+                <span data-en="Findings &amp; materials" data-zh="结论与材料"
+                  >Findings &amp; materials</span
+                >
+              </summary>
+              <p class="citation-title" lang="en">
+                A quotient-word proof and Lean verification of extremality for
+                the (123,132)-avoiding stack
+              </p>
+              <p
+                data-en="At order 2m there are m+1 times as many extremal inputs as at order 2m−1. The repository includes a kernel-checked proof, experiments and attribution to prior work."
+                data-zh="在阶数 2m，极值输入数量是阶数 2m−1 的 m+1 倍。仓库提供内核检查过的证明、实验与相关前人工作的说明。"
+              >
+                At order 2m there are m+1 times as many extremal inputs as at
+                order 2m−1. The repository includes a kernel-checked proof,
+                experiments and attribution to prior work.
+              </p>
+              <div class="resource-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality"
+                  ><span data-en="Repository" data-zh="仓库">Repository</span>
+                  <span aria-hidden="true">↗</span></a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality/blob/HEAD/REPRODUCIBILITY.md"
+                  ><span data-en="Reproduce" data-zh="复现说明">Reproduce</span>
+                  <span aria-hidden="true">↗</span></a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Ts1ngyun/123-132-Avoiding-Stack-Extremality/blob/HEAD/research/M06-extremal-stack-sorting/manuscript/paper.pdf"
+                  ><span data-en="Study" data-zh="研究全文">Study</span>
+                  <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </details>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer section-container">
+      <a class="brand footer-brand" href="#"
+        ><span class="brand-symbol">h<span>.</span></span
+        ><span>Haoyu Hong</span></a
+      >
+      <p>© <span id="copyright-year">2026</span> Haoyu Hong</p>
+      <div class="footer-links">
+        <a href="#research" data-en="Research" data-zh="研究记录">Research</a>
+        <a
+          href="https://github.com/Ts1ngyun"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub<svg class="icon"><use href="#i-external" /></svg></a
+        ><a
+          href="https://www.linkedin.com/in/haoyuhong2006/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn<svg class="icon"><use href="#i-external" /></svg></a
+        ><a href="#" class="back-top" aria-label="Back to top"
+          ><span lang="en">Rolling back the year</span
+          ><span class="back-top-icon"
+            ><svg class="icon"><use href="#i-down" /></svg></span
+        ></a>
       </div>
     </footer>
     <div class="toast" role="status" aria-live="polite" id="toast"></div>
