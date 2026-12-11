@@ -101,8 +101,7 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a class="brand" href="#main"
-          ><span class="monogram" aria-hidden="true">H<span>H</span></span
-          >Haoyu Hong</a
+          ><span class="monogram" aria-hidden="true"></span>Haoyu Hong</a
         >
         <nav class="main-nav" aria-label="Main navigation">
           <a href="#work"><span data-en="Work" data-zh="作品">Work</span></a
@@ -174,8 +173,10 @@
           <div class="plate-foot">
             <span aria-hidden="true">＋</span
             ><span
-              ><span data-en="Axonometric study" data-zh="轴测图习作"
-                >Axonometric study</span
+              ><span
+                data-en="Heat sink / Processor / Mainboard"
+                data-zh="散热器 / 处理器 / 主板"
+                >Heat sink / Processor / Mainboard</span
               ></span
             ><span aria-hidden="true">＋</span>
           </div>
@@ -263,6 +264,12 @@
                     >
                     <span aria-hidden="true">↗</span></a
                   >
+                  <a class="resource" href="assets/cursor-atelier-v0.2.0.webp"
+                    ><span data-en="App screenshot" data-zh="应用截图"
+                      >App screenshot</span
+                    >
+                    <span aria-hidden="true">↗</span></a
+                  >
                 </div>
               </div>
               <div class="cursor-visual">
@@ -344,17 +351,20 @@
               >
             </div>
             <div class="web-body">
-              <a
-                class="archive-preview"
-                href="#workspace"
-                data-open-workspace="about"
+              <a class="archive-preview" href="assets/workspace-archive.webp"
                 ><img
                   src="assets/workspace-archive.webp"
                   width="850"
                   height="563"
                   alt="Original portfolio workspace with city wallpaper"
                   loading="lazy"
-              /></a>
+                /><span
+                  class="archive-caption"
+                  data-en="Archive image · original workspace"
+                  data-zh="存档截图 · 原版工作空间"
+                  >Archive image · original workspace</span
+                ></a
+              >
               <div>
                 <h3>
                   <span data-en="Personal workspace" data-zh="个人工作空间"
@@ -783,7 +793,11 @@
           <h2><span data-en="Workspace" data-zh="工作空间">Workspace</span></h2>
         </div>
         <div class="workspace-wrap" id="workspace">
-          <div class="workspace" aria-label="Interactive personal workspace">
+          <div
+            class="workspace"
+            role="region"
+            aria-label="Interactive personal workspace"
+          >
             <div class="desktop-menubar">
               <span class="desktop-brand"
                 ><svg class="icon"><use href="#i-terminal" /></svg
@@ -796,7 +810,7 @@
                 ></span
               ><span class="desktop-time"
                 ><span class="menubar-detail">Birmingham</span
-                ><time id="workspace-clock"></time
+                ><span id="workspace-clock"></span
               ></span>
             </div>
             <div class="desktop-area">
@@ -1076,7 +1090,7 @@
                 </button>
               </div>
             </div>
-            <div class="dock" aria-label="Workspace shortcuts">
+            <div class="dock" role="group" aria-label="Workspace shortcuts">
               <button
                 class="dock-icon dock-about"
                 type="button"

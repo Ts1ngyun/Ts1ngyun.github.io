@@ -69,7 +69,6 @@
   function updateClock() {
     const now = new Date();
     const clock = $("#workspace-clock");
-    clock.dateTime = now.toISOString();
     clock.textContent = new Intl.DateTimeFormat(
       language === "zh" ? "zh-CN" : "en-GB",
       {

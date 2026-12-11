@@ -1,37 +1,23 @@
-#  Personal Website
+# Haoyu Hong · Portfolio
 
-A personal portfolio with a dark blue visual theme and an interactive macOS-inspired workspace. Built with HTML, CSS, and vanilla JavaScript, without a build step or runtime dependencies.
+An English-first, bilingual personal archive for a Computer Science undergraduate at the University of Birmingham. The site contains two software projects, two public independent studies, a rotating language exhibit and an interactive personal workspace. [Live website](https://ts1ngyun.github.io/)
 
-Live: [ts1ngyun.github.io](https://ts1ngyun.github.io/)
+## Run locally
 
-## Features
+From this directory run `python3 -m http.server 8000 --bind 127.0.0.1`, then open [the local preview](http://127.0.0.1:8000/). The production site is static HTML, CSS and JavaScript and has no compilation step or package dependencies.
 
-- Three interactive tabs — About me (profile and biography), Projects, and Contact — with matching Dock shortcuts and keyboard navigation.
-- Working window controls and Dock shortcuts; Escape exits the expanded workspace.
-- English and Chinese with a saved language preference, and a shared English welcome.
-- Responsive layouts, reduced-motion support, and accessible focus states.
-- Email links and a copy-address button with a manual-copy fallback.
-- Original avatar and city wallpaper retained in the new design.
-- A low, opaque gray 3D building controlled by buttons and decorated with Java, Python, C++, and JavaScript typography and code.
-- A dedicated [Cursor Atelier](https://github.com/Ts1ngyun/cursor-atelier) project showcase with an interactive cursor color preview.
+## Maintain
 
-## Edit and preview
+- Edit English and Chinese in `index.html`. For translated elements update the visible English text, `data-en` and `data-zh`. The `haoyu-language` preference is shared with the earlier site.
+- Keep route anchors stable, including `#main`, `#work`, `#cursor-atelier`, `#research`, `#about` and `#workspace`. Workspace links may select a tab using `data-open-workspace`.
+- Project files carry platform, actual release or deployment status, stack and working resource links. The Cursor Atelier screenshot was captured from the locally built public app-v0.2.0 release, with the original geometric pointer from this portfolio loaded into its editor. The original desktop screenshot links to its full-size image. The live workspace control is a separate link.
+- Review the cited public research repository and its citation metadata before updating a study, results or publication status. Each record exposes a brief abstract, findings, attribution through source links, and reproduction resources. Project selection is curated.
+- Adjust color, spacing and motion tokens at the beginning of `styles.css`. The original processor drawing is in `assets/processor-study.svg`. Change interactive behavior in `script.js`. Keep the email address in the HTML and clipboard handler synchronized.
+- The city photograph and avatar come from this repository's original assets. Reference-site research captures stay in `docs/design-research/`.
+- GitHub Pages publishes from the root of `main` at `ts1ngyun.github.io`. The branch preview is independent of production. Merge only after the owner's final approval. Restore an earlier revision through a reviewed revert if needed.
 
-- `index.html`: content, links, and translations (`data-en` / `data-zh`).
-- `styles.css`: layout, theme, illustrations, and responsive styles.
-- `script.js`: workspace interaction, language preferences, and clipboard handling.
-- `assets/`: avatar, wallpaper, and favicon.
+## Verify
 
-Open `index.html` directly for a basic preview, or serve the directory through any static HTTP server for clipboard support. No package installation or compilation is required. GitHub Pages publishes the site from the repository root on `main`.
+Run `node --check script.js`. For browser regression checks, start the local server above. With Playwright and its Chromium browser installed in your testing environment, run `node tests/portfolio.cjs`. Set `PLAYWRIGHT_MODULE` to an absolute module path if Playwright is external to this checkout. `PORTFOLIO_URL` sets the test origin. Set `QA_REPORT` to save the JSON result.
 
-## About
-
-BSc Computer Science, University of Birmingham (2025–2028).
-
-I’m an undergraduate student who moved to the UK to study after spending six years at Beijing 21CIS. I’m passionate about everything related to computers, and my hobbies are photography and drawing.
-
-- Email: [hehehong2006@gmail.com](mailto:hehehong2006@gmail.com)
-- GitHub: [Ts1ngyun](https://github.com/Ts1ngyun)
-- LinkedIn: [Haoyu Hong](https://www.linkedin.com/in/haoyuhong2006/)
-
-The contact address is `hehehong2006@gmail.com`.
+[Design system](docs/design-research/design-system.md) · [Reference study](docs/design-research/endfield/README.md) · [Visual and functional QA](docs/qa/README.md)
