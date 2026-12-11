@@ -185,7 +185,7 @@
     document.body.classList.toggle("expanded-workspace", expanded);
     // Keep keyboard focus inside the expanded desktop without obscuring other content from assistive tech.
     $$(
-      ".site-header, .hero-copy, .workspace-caption, .about-section, .work-section, .site-footer",
+      ".site-header, .hero, .folio-strip, .work-section, .research, .profile-section, .directory-intro, .site-footer",
     ).forEach((element) => {
       element.inert = expanded;
     });
@@ -354,32 +354,29 @@
     if (!document.hidden) updateClock();
   });
 
+  const plate = $(".plate");
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine) and (min-width: 961px)");
+  function resetPlate() {
+    plate.style.removeProperty("--px");
+    plate.style.removeProperty("--py");
+  }
+  plate.addEventListener("pointermove", (event) => {
+    if (!finePointer.matches || reducedMotion.matches || navigator.hardwareConcurrency <= 2) return;
+    const bounds = plate.getBoundingClientRect();
+    plate.style.setProperty("--px", ((event.clientX - bounds.left) / bounds.width - 0.5) * 9 + "px");
+    plate.style.setProperty("--py", ((event.clientY - bounds.top) / bounds.height - 0.5) * 7 + "px");
+  });
+  plate.addEventListener("pointerleave", resetPlate);
+  reducedMotion.addEventListener("change", resetPlate);
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove("is-pending");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.06 },
-    );
-    document.documentElement.classList.add("motion-ready");
-    $$(".reveal").forEach((element) => {
-      if (element.getBoundingClientRect().top > window.innerHeight) {
-        element.classList.add("is-pending");
-        observer.observe(element);
-      }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({target, isIntersecting}) => {
+        if (isIntersecting) {
+          target.classList.add("motion-cue");
+          observer.unobserve(target);
+        }
+      });
     });
-    reducedMotion.addEventListener("change", (event) => {
-      if (event.matches) {
-        observer.disconnect();
-        $$(".is-pending").forEach((element) =>
-          element.classList.remove("is-pending"),
-        );
-      }
-    });
+    $$(".kicker").forEach((heading) => observer.observe(heading));
   }
 })();
