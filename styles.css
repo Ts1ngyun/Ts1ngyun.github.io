@@ -1301,6 +1301,11 @@ html[lang="zh-CN"] .english-translation {
   padding-top: 15px;
   font-size: 10px;
 }
+.back-top {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
 .toast {
   position: fixed;
   z-index: 30;
