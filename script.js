@@ -71,7 +71,6 @@
   function updateClock() {
     const now = new Date();
     const clock = $("#workspace-clock");
-    clock.dateTime = now.toISOString();
     clock.textContent = new Intl.DateTimeFormat(
       language === "zh" ? "zh-CN" : "en-GB",
       {
@@ -228,9 +227,13 @@
     ),
   );
   $$("[data-open-workspace]").forEach((link) =>
-    link.addEventListener("click", () =>
-      selectTab(link.dataset.openWorkspace, true),
-    ),
+    link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+      selectTab(link.dataset.openWorkspace, true);
+      $(link.hash).scrollIntoView({ block: "start" });
+    }),
   );
   $("[data-restore]").addEventListener("click", () =>
     selectTab(activeTab, true),

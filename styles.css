@@ -350,7 +350,7 @@ svg.icon {
   color: #d0d7e0;
   font-size: 9px;
 }
-.desktop-time time {
+.desktop-time #workspace-clock {
   font-variant-numeric: tabular-nums;
   font-size: 9px;
 }
@@ -2042,7 +2042,7 @@ html[lang="zh-CN"] .workspace-panel h2 {
     gap: 8px;
     font-size: 9px;
   }
-  .desktop-time time {
+  .desktop-time #workspace-clock {
     font-size: 8px;
   }
   .window-path {
