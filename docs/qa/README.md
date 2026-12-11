@@ -22,3 +22,5 @@
 - 使用 Nu HTML Checker 检查最终 `index.html`，无错误。`node --check script.js` 和 `git diff --check` 通过。对交付的文本文件搜索常见 GitHub Token、Firecrawl Key 和 Bearer 凭据格式，无匹配。
 - UI 使用浏览器基础能力。研究资料、外部 Release 与社交页面由对应站点维护；它们日后更新时可复查链接与状态。窗口键盘回归使用浏览器自动化，未进行实际读屏器或实体触屏设备认证。
 - [发布验收及 Lighthouse 原始报告](acceptance/README.md)；[原站归属与部署审计](../design-research/audit.md)。
+
+[独立设计评分与修订证据](independent/report.md)。
