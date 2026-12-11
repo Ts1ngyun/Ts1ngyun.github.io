@@ -1448,6 +1448,7 @@ svg.icon {
   color: #b9c2d2;
 }
 .project-description .text-link {
+  min-height: 32px;
   margin-top: 28px;
 }
 .work-note {
