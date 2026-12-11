@@ -1,0 +1,72 @@
+[
+  {
+    "width": 1440,
+    "name": "Language survives reload using the original preference key",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "Workspace links, tab roles, arrows, End, Home and Dock",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "Close, restore, minimize, expand and Escape",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "Rotatable languages building and cursor swatches",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "Copy email clipboard success and manual fallback",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "Research disclosures expose both reproduction links and can collapse",
+    "result": "pass"
+  },
+  {
+    "width": 1440,
+    "name": "No uncaught page errors",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Language survives reload using the original preference key",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Workspace links, tab roles, arrows, End, Home and Dock",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Close, restore, minimize, expand and Escape",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Rotatable languages building and cursor swatches",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Copy email clipboard success and manual fallback",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "Research disclosures expose both reproduction links and can collapse",
+    "result": "pass"
+  },
+  {
+    "width": 390,
+    "name": "No uncaught page errors",
+    "result": "pass"
+  }
+]

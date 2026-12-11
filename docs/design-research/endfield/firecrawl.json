@@ -1,0 +1,53 @@
+{
+  "endpoint": "POST /v2/scrape",
+  "request": {
+    "url": "https://endfield.hypergryph.com/#lore",
+    "formats": [
+      "html",
+      "screenshot"
+    ],
+    "waitFor": 3000
+  },
+  "htmlCharacters": 629205,
+  "tags": {
+    "html": 1,
+    "body": 1,
+    "div": 582,
+    "h1": 1,
+    "a": 39,
+    "svg": 135,
+    "path": 136,
+    "img": 23,
+    "h2": 7,
+    "span": 51,
+    "rect": 4,
+    "canvas": 1,
+    "video": 3,
+    "filter": 2,
+    "fecolormatrix": 2,
+    "source": 1,
+    "table": 1,
+    "tbody": 1,
+    "tr": 2,
+    "td": 6,
+    "button": 4,
+    "next-route-announcer": 1
+  },
+  "hashReferences": [
+    "https://endfield.hypergryph.com/#aic",
+    "https://endfield.hypergryph.com/#calendar",
+    "https://endfield.hypergryph.com/#gameplay",
+    "https://endfield.hypergryph.com/#home",
+    "https://endfield.hypergryph.com/#information",
+    "https://endfield.hypergryph.com/#lore",
+    "https://endfield.hypergryph.com/#notice",
+    "https://endfield.hypergryph.com/#operator"
+  ],
+  "metadata": {
+    "title": "《明日方舟：终末地》官方网站-Arknights: Endfield",
+    "sourceURL": "https://endfield.hypergryph.com/#lore",
+    "statusCode": 200,
+    "url": "https://endfield.hypergryph.com/#home"
+  },
+  "receivedScreenshot": true
+}

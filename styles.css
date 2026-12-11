@@ -48,6 +48,7 @@ a {
 }
 button:focus-visible,
 a:focus-visible,
+summary:focus-visible,
 [tabindex="0"]:focus-visible {
   outline: 2px solid #b3ccff;
   outline-offset: 5px;
@@ -349,7 +350,7 @@ svg.icon {
   color: #d0d7e0;
   font-size: 9px;
 }
-.desktop-time time {
+.desktop-time #workspace-clock {
   font-variant-numeric: tabular-nums;
   font-size: 9px;
 }
@@ -1447,6 +1448,7 @@ svg.icon {
   color: #b9c2d2;
 }
 .project-description .text-link {
+  min-height: 32px;
   margin-top: 28px;
 }
 .work-note {
@@ -1585,14 +1587,14 @@ svg.icon {
   opacity: 1;
   transform: none;
 }
-.motion-ready .reveal {
-  transition:
-    opacity 0.7s ease,
-    transform 0.7s ease;
-}
-.motion-ready .reveal.is-pending {
-  opacity: 0;
-  transform: translateY(20px);
+@media (prefers-reduced-motion: no-preference) {
+  .reveal.is-visible {
+    animation: section-arrival 360ms ease-out;
+  }
+  @keyframes section-arrival {
+    from { transform: translateY(6px); }
+    to { transform: none; }
+  }
 }
 html[lang="zh-CN"] h1 {
   font-size: clamp(36px, 4vw, 57px);
@@ -2040,7 +2042,7 @@ html[lang="zh-CN"] .workspace-panel h2 {
     gap: 8px;
     font-size: 9px;
   }
-  .desktop-time time {
+  .desktop-time #workspace-clock {
     font-size: 8px;
   }
   .window-path {
@@ -2348,10 +2350,6 @@ html[lang="zh-CN"] .workspace-panel h2 {
     animation: none !important;
     transition: none !important;
   }
-  .motion-ready .reveal.is-pending {
-    opacity: 1;
-    transform: none;
-  }
 }
 /* Keep ambient lighting within the page at tablet widths. */
 .contact-glow {
@@ -2557,7 +2555,10 @@ html[lang="zh-CN"] .workspace-panel h2 {
 }
 .shop-number {
   font: 14px/1 var(--mono);
-  color: #354c5c;
+  padding: 2px 4px;
+  border-radius: 2px;
+  background: #e5e4dc;
+  color: #253644;
   margin: 0 0 12px 9px;
 }
 .shop-door {
@@ -3397,5 +3398,138 @@ html[lang="en"] .window-content .english-translation {
   }
   .window-content #panel-about .profile-facts {
     margin-top: 21px;
+  }
+}
+
+/* Project evidence opens inside the existing two-column cards. */
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 20px;
+}
+.resource-links .text-link,
+.screenshot a > span {
+  min-height: 36px;
+  margin-top: 0;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.screenshot {
+  margin-top: 8px;
+  max-width: 355px;
+}
+.screenshot summary,
+.study summary {
+  color: #c6d5f2;
+  cursor: pointer;
+  font-size: 13px;
+  padding-block: 10px;
+  width: fit-content;
+}
+.screenshot img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.screenshot a > span {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+}
+
+/* The studies share the original page width, type and section rhythm. */
+.research-section {
+  padding-block: clamp(24px, 4vw, 56px) clamp(64px, 7vw, 100px);
+}
+.study {
+  display: grid;
+  grid-template-columns: minmax(130px, 1fr) 3fr;
+  column-gap: clamp(24px, 4vw, 68px);
+  border-top: 1px solid var(--line);
+  padding-block: 28px;
+}
+.study-index {
+  padding-top: 6px;
+  font: 12px/1.65 var(--mono);
+  color: #a4b5cc;
+}
+.study-body {
+  max-width: 68ch;
+  min-width: 0;
+}
+.study h3 {
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+.study p {
+  color: #b9c3d2;
+  font-size: 15px;
+  line-height: 1.75;
+  margin-top: 10px;
+}
+.study .status {
+  font-size: 12px;
+  color: var(--muted);
+}
+.study details[open] {
+  margin-top: 8px;
+  padding-bottom: 4px;
+}
+.study .citation-title {
+  color: var(--text);
+  font-weight: 500;
+}
+.study .resource-links {
+  margin-top: 8px;
+}
+.footer-links a,
+.main-nav a {
+  min-height: 32px;
+  align-content: center;
+}
+.footer-links .back-top {
+  min-height: 44px;
+}
+@media (max-width: 760px) {
+  .study {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 8px;
+    padding-block: 22px;
+  }
+}
+@media (pointer: coarse) {
+  .language-switch {
+    --extra-hit-area: 7px;
+  }
+  .language-switch button {
+    min-height: 44px;
+    margin-block: calc(-1 * var(--extra-hit-area));
+    border-block: var(--extra-hit-area) solid transparent;
+    background-clip: padding-box;
+  }
+  .language-switch button[aria-pressed="true"] {
+    background-clip: padding-box;
+    box-shadow: none;
+  }
+  .cursor-swatches button {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-content: center;
+  }
+  .resource-links .text-link,
+  .screenshot summary,
+  .study summary {
+    min-height: 44px;
+  }
+}
+@media (pointer: coarse) and (max-width: 480px) {
+  .language-switch {
+    --extra-hit-area: 8px;
   }
 }

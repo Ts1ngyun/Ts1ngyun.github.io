@@ -1,0 +1,636 @@
+{
+  "mobile-operator": {
+    "url": "https://endfield.hypergryph.com/#operator",
+    "canvas": 1,
+    "svg": 135,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 22,
+    "animations": [
+      "h5-cn_scrollTipMove__uvZzG"
+    ],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      788,
+      6516,
+      844
+    ]
+  },
+  "desktop-lore": {
+    "url": "https://endfield.hypergryph.com/#lore",
+    "canvas": 1,
+    "svg": 136,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 26,
+    "animations": [],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      1810,
+      8771,
+      900
+    ]
+  },
+  "mobile-lore": {
+    "url": "https://endfield.hypergryph.com/#lore",
+    "canvas": 1,
+    "svg": 135,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 22,
+    "animations": [
+      "h5-cn_scrollTipMove__uvZzG"
+    ],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      1494,
+      6516,
+      844
+    ]
+  },
+  "desktop-operator": {
+    "url": "https://endfield.hypergryph.com/#operator",
+    "canvas": 1,
+    "svg": 136,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 26,
+    "animations": [],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      900,
+      8771,
+      900
+    ]
+  },
+  "desktop-interaction": {
+    "initial": {
+      "url": "https://endfield.hypergryph.com/#lore",
+      "scrollY": 1810,
+      "scrollH": 8771,
+      "hash": "#lore"
+    },
+    "beforeHover": [
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "matrix(1, 0, 0, 1, 0, 160.875)",
+        "0.3s, 0.3s"
+      ],
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(217, 217, 217)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "matrix(1, 0, 0, 1, -12.375, -13.7812)",
+        "0.2s, 0.3s"
+      ],
+      [
+        "rgb(217, 217, 217)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "0",
+        "matrix(1, 0, 0, 1, -9, -6.32812)",
+        "0.2s, 0.3s"
+      ]
+    ],
+    "afterHover": [
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "matrix(1, 0, 0, 1, 0, 160.875)",
+        "0.3s, 0.3s"
+      ],
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(133, 133, 133)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "matrix(1, 0, 0, 1, -12.375, -13.7812)",
+        "0.2s, 0.3s"
+      ],
+      [
+        "rgb(133, 133, 133)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(25, 25, 25)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "matrix(1, 0, 0, 1, 0, -6.32812)",
+        "0.2s, 0.3s"
+      ]
+    ],
+    "afterWheel": {
+      "url": "https://endfield.hypergryph.com/#information",
+      "scrollY": 2600,
+      "scrollH": 8771,
+      "hash": "#information"
+    },
+    "computedTypeSamples": [
+      [
+        "SansMedium",
+        "10.125px",
+        "400",
+        "rgb(25, 25, 25)"
+      ],
+      [
+        "SansMedium",
+        "11.25px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Gilroy-Medium",
+        "20.25px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansBold",
+        "27px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Gilroy-Light",
+        "67.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Gilroy-Medium",
+        "15.75px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "9px",
+        "400",
+        "rgb(255, 240, 0)"
+      ],
+      [
+        "SansRegular",
+        "20.25px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "13.5px",
+        "400",
+        "rgb(153, 153, 153)"
+      ],
+      [
+        "SansRegular",
+        "33.75px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "16.875px",
+        "400",
+        "rgb(136, 136, 136)"
+      ],
+      [
+        "SansMedium",
+        "15.75px",
+        "400",
+        "rgb(238, 238, 238)"
+      ]
+    ]
+  },
+  "mobile-information": {
+    "url": "https://endfield.hypergryph.com/#information",
+    "canvas": 1,
+    "svg": 135,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        false
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 22,
+    "animations": [
+      "h5-cn_scrollTipMove__uvZzG"
+    ],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      2245,
+      6516,
+      844
+    ]
+  },
+  "mobile-interaction": {
+    "initial": {
+      "url": "https://endfield.hypergryph.com/#lore",
+      "scrollY": 1494,
+      "scrollH": 6516,
+      "hash": "#lore"
+    },
+    "navLinks": [
+      "首页",
+      "干员情报",
+      "世界观资料",
+      "影像资料",
+      "版本日历",
+      "玩法介绍",
+      "集成工业知识",
+      "公告"
+    ],
+    "computedTypeSamples": [
+      [
+        "SansMedium",
+        "10.8333px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansMedium",
+        "28.1667px",
+        "400",
+        "rgb(153, 153, 153)"
+      ],
+      [
+        "SansBold",
+        "28.1667px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Gilroy-Medium",
+        "5.77778px",
+        "400",
+        "rgb(25, 25, 25)"
+      ],
+      [
+        "SansMedium",
+        "10.8333px",
+        "400",
+        "rgb(25, 25, 25)"
+      ],
+      [
+        "sans-serif",
+        "10.8333px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Gilroy-Light",
+        "10.8333px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Gilroy-Medium",
+        "21.6667px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Gilroy-Medium",
+        "13px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansBold",
+        "17.3333px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Gilroy-Light",
+        "46.9444px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Gilroy-Medium",
+        "11.5556px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "7.22222px",
+        "400",
+        "rgb(255, 240, 0)"
+      ],
+      [
+        "SansRegular",
+        "17.3333px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "10.8333px",
+        "400",
+        "rgb(153, 153, 153)"
+      ],
+      [
+        "SansRegular",
+        "26px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SansRegular",
+        "10.8333px",
+        "400",
+        "rgb(136, 136, 136)"
+      ],
+      [
+        "SansMedium",
+        "10.1111px",
+        "400",
+        "rgb(238, 238, 238)"
+      ]
+    ]
+  },
+  "desktop-information": {
+    "url": "https://endfield.hypergryph.com/#information",
+    "canvas": 1,
+    "svg": 136,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        false
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 26,
+    "animations": [],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      2741,
+      8771,
+      900
+    ]
+  },
+  "mobile-home": {
+    "url": "https://endfield.hypergryph.com/#home",
+    "canvas": 1,
+    "svg": 135,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 22,
+    "animations": [
+      "h5-cn_scrollTipMove__uvZzG"
+    ],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      0,
+      6516,
+      844
+    ]
+  },
+  "desktop-home": {
+    "url": "https://endfield.hypergryph.com/#home",
+    "canvas": 1,
+    "svg": 136,
+    "styles": 17,
+    "videos": [
+      [
+        2578,
+        4,
+        true
+      ],
+      [
+        1920,
+        4,
+        true
+      ],
+      [
+        0,
+        0,
+        true
+      ]
+    ],
+    "imageLoad": 26,
+    "animations": [],
+    "fonts": [
+      "Roboto-Regular",
+      "Gilroy-Light",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Medium",
+      "Gilroy-Medium",
+      "SpaceGrotesk",
+      "SDK_Sans-Regular",
+      "SDK_Sans-Medium",
+      "SansMedium"
+    ],
+    "scroll": [
+      0,
+      8771,
+      900
+    ]
+  }
+}

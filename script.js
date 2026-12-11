@@ -35,8 +35,10 @@
       "Please select and copy the email address.",
       "请选中邮箱地址进行复制。",
     ],
-    home: ["Haoyu Hong home", "Haoyu Hong 首页"],
-    top: ["Back to top", "返回顶部"],
+    language: ["Language", "语言"],
+    github: ["Visit GitHub profile", "访问 GitHub 个人主页"],
+    home: ["h. Haoyu Hong PORTFOLIO · Home", "h. Haoyu Hong PORTFOLIO · 首页"],
+    top: ["Rolling back the year · Back to top", "Rolling back the year · 返回顶部"],
     navigation: ["Main navigation", "主导航"],
     workspace: ["Interactive personal workspace", "可交互的个人工作空间"],
     tabs: ["Workspace sections", "工作空间栏目"],
@@ -69,7 +71,6 @@
   function updateClock() {
     const now = new Date();
     const clock = $("#workspace-clock");
-    clock.dateTime = now.toISOString();
     clock.textContent = new Intl.DateTimeFormat(
       language === "zh" ? "zh-CN" : "en-GB",
       {
@@ -88,6 +89,9 @@
     $$("[data-en][data-zh]").forEach((element) => {
       element.textContent = element.dataset[language];
     });
+    $$("[data-alt-en][data-alt-zh]").forEach((image) => {
+      image.alt = language === "zh" ? image.dataset.altZh : image.dataset.altEn;
+    });
     $$("[data-lang]").forEach((button) =>
       button.setAttribute(
         "aria-pressed",
@@ -103,6 +107,8 @@
     const targets = {
       ".site-header .brand": "home",
       ".main-nav": "navigation",
+      ".language-switch": "language",
+      ".dock-github": "github",
       ".back-top": "top",
       ".workspace": "workspace",
       ".workspace-tabs": "tabs",
@@ -183,9 +189,12 @@
     expanded = next;
     workspace.classList.toggle("is-expanded", expanded);
     document.body.classList.toggle("expanded-workspace", expanded);
-    // Keep keyboard focus inside the expanded desktop without obscuring other content from assistive tech.
+    workspace.setAttribute("role", expanded ? "dialog" : "region");
+    if (expanded) workspace.setAttribute("aria-modal", "true");
+    else workspace.removeAttribute("aria-modal");
+    // Sibling sections stay outside the expanded dialog's focus order.
     $$(
-      ".site-header, .hero-copy, .workspace-caption, .about-section, .work-section, .site-footer",
+      ".skip-link, .site-header, .hero-copy, .about-section, .work-section, .research-section, .site-footer",
     ).forEach((element) => {
       element.inert = expanded;
     });
@@ -218,9 +227,13 @@
     ),
   );
   $$("[data-open-workspace]").forEach((link) =>
-    link.addEventListener("click", () =>
-      selectTab(link.dataset.openWorkspace, true),
-    ),
+    link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+      selectTab(link.dataset.openWorkspace, true);
+      $(link.hash).scrollIntoView({ block: "start" });
+    }),
   );
   $("[data-restore]").addEventListener("click", () =>
     selectTab(activeTab, true),
@@ -347,7 +360,11 @@
     /* Use English when storage is unavailable. */
   }
   setLanguage(savedLanguage || "en", false);
-  selectTab("about");
+  selectTab(location.hash === "#contact" ? "contact" : "about");
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#contact") selectTab("contact", true);
+    if (location.hash === "#workspace") selectTab("about", true);
+  });
   $("#copyright-year").textContent = new Date().getFullYear();
   setInterval(updateClock, 60000);
   document.addEventListener("visibilitychange", () => {
@@ -355,31 +372,14 @@
   });
 
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove("is-pending");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.06 },
-    );
-    document.documentElement.classList.add("motion-ready");
-    $$(".reveal").forEach((element) => {
-      if (element.getBoundingClientRect().top > window.innerHeight) {
-        element.classList.add("is-pending");
-        observer.observe(element);
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
       }
     });
-    reducedMotion.addEventListener("change", (event) => {
-      if (event.matches) {
-        observer.disconnect();
-        $$(".is-pending").forEach((element) =>
-          element.classList.remove("is-pending"),
-        );
-      }
-    });
+    $$(".reveal").forEach((element) => observer.observe(element));
   }
 })();
