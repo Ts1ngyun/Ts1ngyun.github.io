@@ -1,0 +1,557 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          150,
+          0,
+          1140,
+          88
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          24,
+          191,
+          1392,
+          115
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "100px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          163,
+          1440,
+          216
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          180,
+          437,
+          1080,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          180,
+          437,
+          1080,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          610.2,
+          1471.2,
+          229.9,
+          193.6
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          150,
+          1984.2,
+          144,
+          44.2
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "34px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          150,
+          0,
+          1140,
+          88
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          24,
+          191,
+          1392,
+          115
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "100px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          163,
+          1440,
+          216
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          180,
+          437,
+          1080,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          180,
+          437,
+          1080,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          610.2,
+          1471.2,
+          229.9,
+          193.6
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          150,
+          1984.2,
+          144,
+          44.2
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "34px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#workspace": false,
+      ".workspace": false,
+      "#life-building": false,
+      "#work-title": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          32,
+          0,
+          704,
+          88
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          24,
+          180,
+          720,
+          66.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "58px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          152,
+          768,
+          167.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          32,
+          377.7,
+          704,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          32,
+          377.7,
+          704,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          274.2,
+          1411.9,
+          229.9,
+          193.6
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          32,
+          1923.4,
+          144,
+          44.2
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "34px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          32,
+          0,
+          704,
+          88
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          24,
+          180,
+          720,
+          66.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "58px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          152,
+          768,
+          167.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          32,
+          377.7,
+          704,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          32,
+          377.7,
+          704,
+          715
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          274.2,
+          1411.9,
+          229.9,
+          193.6
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          32,
+          1923.4,
+          144,
+          44.2
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "34px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#workspace": false,
+      ".workspace": false,
+      "#life-building": false,
+      "#work-title": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          20,
+          0,
+          350,
+          76
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          20,
+          145,
+          350,
+          69
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "60px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          117,
+          390,
+          170
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          12,
+          324,
+          366,
+          694
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          12,
+          324,
+          366,
+          694
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          111.5,
+          1263.7,
+          174.7,
+          147.1
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          20,
+          1723.9,
+          350,
+          37.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "29px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          20,
+          0,
+          350,
+          76
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          20,
+          145,
+          350,
+          69
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "60px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          0,
+          117,
+          390,
+          170
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#workspace": {
+        "rect": [
+          12,
+          324,
+          366,
+          694
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".workspace": {
+        "rect": [
+          12,
+          324,
+          366,
+          694
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#life-building": {
+        "rect": [
+          111.5,
+          1263.7,
+          174.7,
+          147.1
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "15px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#work-title": {
+        "rect": [
+          20,
+          1723.9,
+          350,
+          37.7
+        ],
+        "font": "-apple-system, \"system-ui\", \"Segoe UI\", \"Helvetica Neue\", Arial, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "29px",
+        "color": "rgb(240, 241, 245)",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#workspace": false,
+      ".workspace": false,
+      "#life-building": false,
+      "#work-title": false
+    }
+  }
+]
