@@ -3502,15 +3502,33 @@ html[lang="en"] .window-content .english-translation {
   }
 }
 @media (pointer: coarse) {
+  .language-switch {
+    --extra-hit-area: 7px;
+  }
+  .language-switch button {
+    min-height: 44px;
+    margin-block: calc(-1 * var(--extra-hit-area));
+    border-block: var(--extra-hit-area) solid transparent;
+    background-clip: padding-box;
+  }
+  .language-switch button[aria-pressed="true"] {
+    background-clip: padding-box;
+    box-shadow: none;
+  }
   .cursor-swatches button {
     width: 38px;
     height: 38px;
     display: grid;
     place-content: center;
   }
-  .resource-links a,
+  .resource-links .text-link,
   .screenshot summary,
   .study summary {
     min-height: 44px;
+  }
+}
+@media (pointer: coarse) and (max-width: 480px) {
+  .language-switch {
+    --extra-hit-area: 8px;
   }
 }

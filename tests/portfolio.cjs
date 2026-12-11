@@ -15,6 +15,7 @@ const fs = require("node:fs/promises");
     const context = await browser.newContext({
       viewport: { width, height },
       reducedMotion: "reduce",
+      hasTouch: width === 390,
     });
     const page = await context.newPage(),
       faults = [];
@@ -134,6 +135,11 @@ const fs = require("node:fs/promises");
     }
     assert.equal(await all('#cursor-atelier a[href$="/releases/tag/app-v0.2.0"]').count(), 1);
     assert.equal(await all('#cursor-atelier a[href$="#readme"]').count(), 1);
+    if (await page.evaluate(() => matchMedia("(pointer: coarse)").matches)) {
+      for (const target of await all("#cursor-atelier .resource-links a, [data-lang]").all()) {
+        assert((await target.boundingBox()).height >= 44);
+      }
+    }
     steps.push("Project screenshots open with the keyboard and both version resources exist");
     assert.equal(await all(".study summary").count(), 2);
     for (const summary of await all(".study summary").all()) {
