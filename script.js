@@ -355,22 +355,35 @@
   });
 
   const plate = $(".plate");
-  const finePointer = matchMedia("(hover: hover) and (pointer: fine) and (min-width: 961px)");
+  const finePointer = matchMedia(
+    "(hover: hover) and (pointer: fine) and (min-width: 961px)",
+  );
   function resetPlate() {
     plate.style.removeProperty("--px");
     plate.style.removeProperty("--py");
   }
   plate.addEventListener("pointermove", (event) => {
-    if (!finePointer.matches || reducedMotion.matches || navigator.hardwareConcurrency <= 2) return;
+    if (
+      !finePointer.matches ||
+      reducedMotion.matches ||
+      navigator.hardwareConcurrency <= 2
+    )
+      return;
     const bounds = plate.getBoundingClientRect();
-    plate.style.setProperty("--px", ((event.clientX - bounds.left) / bounds.width - 0.5) * 9 + "px");
-    plate.style.setProperty("--py", ((event.clientY - bounds.top) / bounds.height - 0.5) * 7 + "px");
+    plate.style.setProperty(
+      "--px",
+      ((event.clientX - bounds.left) / bounds.width - 0.5) * 9 + "px",
+    );
+    plate.style.setProperty(
+      "--py",
+      ((event.clientY - bounds.top) / bounds.height - 0.5) * 7 + "px",
+    );
   });
   plate.addEventListener("pointerleave", resetPlate);
   reducedMotion.addEventListener("change", resetPlate);
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(({target, isIntersecting}) => {
+      entries.forEach(({ target, isIntersecting }) => {
         if (isIntersecting) {
           target.classList.add("motion-cue");
           observer.unobserve(target);

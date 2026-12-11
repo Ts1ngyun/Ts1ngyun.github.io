@@ -266,7 +266,7 @@
 <polygon points="326.0,265.1 330.0,267.0 330.0,201.0 326.0,199.1" fill="#a6aa9d" stroke="#292b24" stroke-width="0.9"/>
 <polygon points="479.2,194.8 330.0,267.0 330.0,201.0 479.2,128.8" fill="#5a6053" stroke="#292b24" stroke-width="0.9"/>
 <polygon points="475.2,126.9 479.2,128.8 330.0,201.0 326.0,199.1" fill="#e4e4d9" stroke="#292b24" stroke-width="0.9"/>
-<g stroke="#61655a" stroke-width="1"><path d="M403 124h39l20-20h72M378 273h63l17-17h77M472 359h62"/></g>
-<g fill="#252920" font-family="monospace" font-size="11" letter-spacing=".6"><text x="468" y="98">HEAT SINK</text><text x="465" y="249">PROCESSOR</text><text x="465" y="377">MAINBOARD</text></g>
+<g stroke="#61655a" stroke-width="1"><path d="M472 154h28l26-26h60M400 264h78l22-22h83M510 359h75"/></g>
+<g fill="#252920" font-family="monospace" font-size="13" letter-spacing=".6"><text x="526" y="119">HEAT SINK</text><text x="510" y="235">PROCESSOR</text><text x="526" y="351">MAINBOARD</text></g>
 <g stroke="#8a8c7d" stroke-width=".9"><path d="M39 401l172 82M34 406l10-12M205 489l11-13M50 402l8-4M195 477l8-4"/></g>
 </svg>
